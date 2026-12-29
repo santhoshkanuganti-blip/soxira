@@ -17,7 +17,7 @@ type IndustryData = {
   solutions: { title: string; desc: string }[];
   benefits: string[];
   vitaranRelevance: string;
-  caseStudyTeaser: string;
+  caseStudyTeaser?: string;
   deepDives?: { label: string; href: string }[];
 };
 
@@ -37,7 +37,7 @@ const INDUSTRIES: Record<string, IndustryData> = {
       { title: 'Scaling Bottlenecks', desc: 'Growing beyond a single location becomes operationally chaotic without the right systems.' },
     ],
     solutions: [
-      { title: 'VitaranAI', desc: 'Our flagship AI operating system for MSMEs — automates procurement, inventory, sales, vendor management, and analytics.' },
+      { title: 'VitaranAI', desc: 'Our own product for LPG gas agencies and distributors — orders, deliveries, full and empty cylinder stock, GST invoices and collections.' },
       { title: 'AI Dashboards', desc: 'Real-time KPI dashboards with predictive analytics designed for MSME business leaders.' },
       { title: 'Cloud Migration', desc: 'Move from legacy software to modern cloud-based systems with zero downtime.' },
       { title: 'AI Agents', desc: 'Autonomous AI workflows that handle repetitive tasks — from purchase approvals to invoice processing.' },
@@ -50,40 +50,38 @@ const INDUSTRIES: Record<string, IndustryData> = {
       'Multi-branch management from a single platform',
       'Mobile-ready, India-first platform',
     ],
-    vitaranRelevance: 'VitaranAI is specifically designed for Indian MSMEs — affordable AI-powered operations from procurement to analytics, available on mobile and web.',
-    caseStudyTeaser: 'A leading cement distributor in Telangana eliminated stockouts by 85% and achieved 3.5x ROI in 6 months with VitaranAI.',
+    vitaranRelevance: 'VitaranAI is our own product, built for Indian LPG gas agencies and distributors — a typical small business that runs on orders, deliveries, stock and credit. It works on the web and as an Android app.',
   },
 
   distributors: {
     title: 'AI-Powered Distributor Management',
-    subtitle: 'VitaranAI — The Operating System for Indian Distribution Networks',
+    subtitle: 'VitaranAI — Gas Agency Software for LPG Agencies and Distributors in India',
     badge: 'Distributors',
-    hero: 'Distribution businesses run on speed, accuracy, and relationships. VitaranAI gives distributors complete control over procurement, inventory, sales, route optimization, and vendor management — powered by AI.',
-    seoTitle: 'AI Distributor Management Software India | VitaranAI | Soxira',
-    seoDesc: 'VitaranAI — AI-powered distributor management software for Indian businesses. Automate inventory, orders, routes, and vendor management.',
-    keywords: ['distributor management software India', 'VitaranAI', 'AI inventory management', 'distribution automation India'],
+    hero: 'Distribution businesses run on speed, accuracy, and relationships. VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira AI Solutions. It brings orders, delivery staff, full and empty cylinder stock, GST invoices and customer collections into one system on the web and Android.',
+    seoTitle: 'Gas Agency & LPG Distributor Software India | VitaranAI | Soxira',
+    seoDesc: 'VitaranAI is gas agency software for LPG agencies and distributors in India: orders, deliveries, cylinder stock, GST invoices and collections.',
+    keywords: ['gas agency software', 'LPG distributor software India', 'VitaranAI', 'LPG agency management software'],
     challenges: [
-      { title: 'Inventory Chaos', desc: 'Stockouts and overstocking cause revenue loss and dealer dissatisfaction.' },
-      { title: 'Order Processing Delays', desc: 'Manual order processing across multiple dealers leads to delays and errors.' },
-      { title: 'Route Inefficiency', desc: 'Unoptimized delivery routes increase fuel costs and missed deliveries.' },
+      { title: 'Cylinder Stock Confusion', desc: 'Full and empty cylinders move between godown, delivery staff and customers, and paper registers rarely match.' },
+      { title: 'Order Processing Delays', desc: 'Bookings arrive by phone, WhatsApp and walk-in, and get lost or duplicated.' },
+      { title: 'Delivery Handover', desc: 'Without a record of what each delivery person took and returned, cash and empties go missing.' },
       { title: 'Payment Tracking', desc: 'Chasing outstanding payments and reconciling collections is a full-time job.' },
     ],
     solutions: [
-      { title: 'Smart Inventory', desc: 'AI-driven demand forecasting with real-time stock visibility across all depots and dealers.' },
-      { title: 'Order Automation', desc: 'Automated order processing from receipt to fulfillment with approval workflows.' },
-      { title: 'Route Optimization', desc: 'AI-powered route planning that reduces fuel costs and ensures on-time delivery.' },
+      { title: 'Full & Empty Stock', desc: 'Live full and empty cylinder stock per cylinder size, with a daily summary and a customer-wise cylinder ledger.' },
+      { title: 'Orders & Deliveries', desc: 'Domestic and commercial orders, online booking for customers, and assignment to delivery staff.' },
+      { title: 'GST Invoices', desc: 'GST invoices with your price list and credit terms for commercial customers.' },
       { title: 'Collections Intelligence', desc: 'Automated payment reminders, outstanding tracking, and collections analytics.' },
     ],
     benefits: [
-      'Eliminate stockouts by up to 85%',
-      'Reduce order processing time from hours to minutes',
-      'Cut fuel costs by 30-35% with route optimization',
-      'Real-time visibility across all dealer locations',
-      'Automated collections and payment tracking',
-      'Mobile app for field sales teams',
+      'One record of orders, deliveries and payments',
+      'Full and empty cylinder stock you can check any time',
+      'Delivery staff handover of cylinders and cash',
+      'Outstanding and overdue empties per customer',
+      'Web app plus an Android app on Google Play',
+      'Made in Hyderabad for Indian gas agencies',
     ],
-    vitaranRelevance: 'VitaranAI is purpose-built for Indian distributors — cement, steel, FMCG, medical, LPG, auto parts, and more. It handles the full distribution cycle from procurement to customer delivery.',
-    caseStudyTeaser: 'A medical distributor in Hyderabad achieved zero expiry waste and 100% regulatory compliance after deploying VitaranAI\'s AI inventory system.',
+    vitaranRelevance: 'VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira AI Solutions. It is used by gas agencies to run daily orders, deliveries, cylinder stock and collections. It does not do route optimisation or GPS tracking, and it is not connected to oil company portals. Pricing and details are at VitaranAI.in.',
   },
 
   manufacturing: {
@@ -114,7 +112,7 @@ const INDUSTRIES: Record<string, IndustryData> = {
       'Predictive maintenance insights',
       'Regulatory compliance automation',
     ],
-    vitaranRelevance: 'VitaranAI supports manufacturing businesses with procurement automation, vendor management, inventory tracking, and analytics — ideal for MSME manufacturers.',
+    vitaranRelevance: 'VitaranAI, our own product, is gas agency software for LPG agencies and distributors. For manufacturers, Soxira delivers custom AI, Oracle and data projects instead.',
     caseStudyTeaser: 'A cement manufacturer in Andhra Pradesh reduced procurement cycle time by 60% and achieved 28% revenue growth with Soxira\'s AI supply chain platform.',
     deepDives: [{ label: 'Oracle SCM for Manufacturing', href: '/solutions/oracle-scm-for-manufacturing' }],
   },
@@ -147,7 +145,7 @@ const INDUSTRIES: Record<string, IndustryData> = {
       'Digital customer onboarding',
       'AI-powered collections optimization',
     ],
-    vitaranRelevance: 'For finance-sector businesses with distribution and field operations, VitaranAI provides collections tracking, payment management, and field agent intelligence.',
+    vitaranRelevance: 'VitaranAI, our own product, is gas agency software for LPG agencies and distributors. For finance-sector clients, Soxira delivers custom AI, Oracle and data projects instead.',
     caseStudyTeaser: 'A lending NBFC reduced credit approval time by 80% and improved collection efficiency by 40% with Soxira\'s AI credit intelligence platform.',
     deepDives: [
       { label: 'Oracle Financials Cloud for Finance & NBFCs', href: '/solutions/oracle-financials-for-finance' },
@@ -183,7 +181,7 @@ const INDUSTRIES: Record<string, IndustryData> = {
       'Personalized customer communications',
       'Real-time risk dashboards',
     ],
-    vitaranRelevance: 'Insurance distributors and agents benefit from VitaranAI\'s policy tracking, premium collection management, and customer relationship intelligence.',
+    vitaranRelevance: 'VitaranAI, our own product, is gas agency software for LPG agencies and distributors. For insurance clients, Soxira delivers custom AI, Oracle and data projects instead.',
     caseStudyTeaser: 'A general insurance company reduced claims TAT by 55% and improved fraud detection accuracy by 35% with Soxira\'s AI claims intelligence platform.',
     deepDives: [
       { label: 'Cloud Migration for Insurance', href: '/solutions/cloud-migration-for-insurance' },
@@ -219,8 +217,7 @@ const INDUSTRIES: Record<string, IndustryData> = {
       'Real-time supply chain visibility',
       'Mobile tracking for field medical representatives',
     ],
-    vitaranRelevance: 'VitaranAI\'s specialized healthcare module handles drug inventory with FIFO management, expiry tracking, batch management, and regulatory compliance built-in.',
-    caseStudyTeaser: 'A pharmaceutical distributor in Hyderabad achieved zero expiry waste and 100% CDSCO compliance, reducing inventory costs by 30% with VitaranAI.',
+    vitaranRelevance: 'VitaranAI, our own product, is gas agency software for LPG agencies and distributors. For healthcare and pharma clients, Soxira delivers custom AI, cloud and data projects instead.',
     deepDives: [{ label: 'Cloud Migration for Healthcare & Pharma Distribution', href: '/solutions/cloud-migration-for-healthcare' }],
   },
 };
@@ -382,6 +379,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         </section>
 
         {/* Case study teaser */}
+        {industry.caseStudyTeaser && (
         <section className="px-4 py-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
             <div className="rounded-3xl border border-line bg-surface-2 p-10">
@@ -395,6 +393,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
             </div>
           </div>
         </section>
+        )}
 
         {/* CTA */}
         <section className="px-4 py-16 sm:px-6 lg:px-8">

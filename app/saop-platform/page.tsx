@@ -286,7 +286,7 @@ export default function SaopPlatformPage() {
               </div>
               <div className="rounded-2xl border border-line bg-surface p-6">
                 <h3 className="font-semibold text-ink">How is this different from VitaranAI?</h3>
-                <p className="mt-2.5 text-sm leading-6 text-ink-muted">VitaranAI is Soxira&rsquo;s own business operations platform — it runs day-to-day procurement, inventory and sales. SAOP is a broader orchestration layer that connects to <em>any</em> existing system, including third-party ERPs like SAP or Oracle, not specific to one workflow.</p>
+                <p className="mt-2.5 text-sm leading-6 text-ink-muted">VitaranAI is Soxira&rsquo;s own gas agency software for LPG agencies and distributors — it runs their day-to-day orders, deliveries, cylinder stock and collections. SAOP is a broader orchestration layer that connects to <em>any</em> existing system, including third-party ERPs like SAP or Oracle, not specific to one workflow.</p>
               </div>
               <div className="rounded-2xl border border-line bg-surface p-6">
                 <h3 className="font-semibold text-ink">What deployment options are available?</h3>

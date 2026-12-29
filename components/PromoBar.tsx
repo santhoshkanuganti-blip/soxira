@@ -15,7 +15,7 @@ export type PromoBarData = {
 
 const DEFAULT_PROMO: PromoBarData = {
   title: 'VitaranAI is live',
-  description: 'AI-powered operations for growing businesses',
+  description: 'Gas agency software for LPG agencies and distributors',
   ctaText: 'Explore VitaranAI',
   ctaUrl: 'https://VitaranAI.in',
 };

@@ -61,12 +61,12 @@ const structuredData = {
 };
 
 const VITARANAI_FEATURES = [
-  { title: 'Procurement', desc: 'Automate purchase requisitions, approvals, and vendor ordering end-to-end.', icon: '📦' },
-  { title: 'Inventory', desc: 'Real-time stock visibility with AI-powered demand forecasting across locations.', icon: '🏭' },
-  { title: 'Sales', desc: 'Track orders, beat plans, and collections with AI-driven sales intelligence.', icon: '📈' },
-  { title: 'Vendor Management', desc: 'Centralize vendor onboarding, performance tracking, and payments.', icon: '🤝' },
-  { title: 'Finance', desc: 'Automated accounts payable/receivable, ledger reconciliation and cash flow analytics.', icon: '💰' },
-  { title: 'Analytics', desc: 'Executive dashboards with predictive insights, KPIs, and custom reports.', icon: '📊' },
+  { title: 'Orders', desc: 'Domestic and commercial cylinder orders, plus online booking for customers.', icon: '📦' },
+  { title: 'Cylinder Stock', desc: 'Full and empty cylinder stock per cylinder size, with a daily summary.', icon: '🏭' },
+  { title: 'Deliveries', desc: 'Assign orders to delivery staff and record the handover of cylinders and cash.', icon: '🚚' },
+  { title: 'GST Invoices', desc: 'GST invoices with your price list and credit terms.', icon: '🧾' },
+  { title: 'Collections', desc: 'Outstanding payments and overdue empties per customer.', icon: '💰' },
+  { title: 'Reports', desc: 'Owner reports on the web and the Android app.', icon: '📊' },
 ];
 
 async function getHomePageData() {
@@ -199,7 +199,7 @@ export default async function Home() {
                     </div>
 
                     <p className="mb-5 text-sm leading-6 text-ink-muted">
-                      AI-powered operating system for small and medium businesses, distributors and manufacturers — from procurement to analytics.
+                      Gas agency software for LPG agencies and distributors in India — orders, deliveries, cylinder stock, GST invoices and collections.
                     </p>
 
                     <div className="grid grid-cols-3 gap-2">

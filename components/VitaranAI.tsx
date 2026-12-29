@@ -10,9 +10,9 @@ export default function VitaranAI() {
       <div className="relative grid gap-8 lg:grid-cols-[1.2fr_0.8fr] items-center">
         <div>
           <span className="inline-flex rounded-full bg-surface-2 px-4 py-2 text-sm font-semibold uppercase tracking-[0.3em] text-ink/80">VitaranAI</span>
-          <h2 className="mt-6 text-3xl md:text-4xl font-semibold text-ink">Distributor management software for intelligent trade operations</h2>
+          <h2 className="mt-6 text-3xl md:text-4xl font-semibold text-ink">Gas agency software for LPG agencies and distributors</h2>
           <p className="mt-4 max-w-2xl text-ink/90 leading-8">
-            VitaranAI delivers automated order management, inventory forecasting, and distributor performance analytics for India’s distribution networks. Built for SMEs, D2C brands, and enterprise distributors looking to scale with AI.
+            VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira AI Solutions. It runs orders, delivery staff, full and empty cylinder stock, GST invoices and customer collections on the web and Android.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a href="https://VitaranAI.in" target="_blank" rel="noreferrer" className="inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-100">

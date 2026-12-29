@@ -6,8 +6,8 @@ const products = [
   {
     name: 'VitaranAI',
     icon: '🔗',
-    tag: 'Distribution & Logistics',
-    desc: 'AI-powered distribution and order management system for cement, steel, gas, and FMCG distributors — optimizing inventory, sales, and financial operations.',
+    tag: 'LPG Gas Agencies',
+    desc: 'Gas agency software for LPG agencies and distributors in India — orders, deliveries, full and empty cylinder stock, GST invoices and collections.',
     href: 'https://VitaranAI.in',
     external: true,
     gradient: '',

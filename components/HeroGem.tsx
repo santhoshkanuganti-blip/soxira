@@ -8,7 +8,7 @@ const SHAPES: { name: ShapeName; label: string; detail: string }[] = [
   { name: 'blocks', label: 'Snowflake · Data Warehouse', detail: 'Unified, analytics-ready warehouse architecture' },
   { name: 'ring', label: 'DBT · Governed Pipelines', detail: 'Tested, version-controlled ETL/ELT models' },
   { name: 'water', label: 'AI Dashboards · Real-Time Analytics', detail: 'Executive scorecards with live anomaly detection' },
-  { name: 'gem', label: 'VitaranAI · Live Platform', detail: 'Order processing: 4hrs → 15min' },
+  { name: 'gem', label: 'VitaranAI · Live Platform', detail: 'Gas agency software for LPG distributors' },
 ];
 
 const CYCLE_MS = 4800;

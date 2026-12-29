@@ -19,7 +19,7 @@ const INDUSTRIES = [
   {
     title: 'Distributors',
     href: '/industries/distributors',
-    desc: 'VitaranAI — end-to-end distributor management with AI inventory and route optimization.',
+    desc: 'VitaranAI — gas agency software for LPG agencies and distributors: orders, deliveries, cylinder stock and collections.',
     cta: 'Explore VitaranAI',
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="h-7 w-7">

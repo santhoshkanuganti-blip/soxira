@@ -8,11 +8,11 @@ import { siteConfig } from '@/config/site';
 export const dynamic = 'force-static';
 
 export const metadata: Metadata = {
-  title: 'Distributor Management Software India | VitaranAI by Soxira',
+  title: 'Gas Agency & LPG Distributor Software | VitaranAI by Soxira',
   alternates: { canonical: `https://${siteConfig.domain}/distributor-management-software` },
   description:
-    'VitaranAI is distributor management software from Soxira that optimizes inventory, orders and routes for distribution networks in India.',
-  keywords: ['distributor management software India', 'VitaranAI', 'distribution software', 'distributor app'],
+    'VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira: orders, deliveries, cylinder stock, GST invoices and collections.',
+  keywords: ['gas agency software', 'LPG distributor software', 'VitaranAI', 'distributor management software India'],
 };
 
 const structuredData = {
@@ -34,10 +34,10 @@ export default function DistributorPage() {
       <main className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <article className="space-y-10">
           <header className="space-y-4">
-            <p className="inline-flex rounded-full bg-surface-2 px-4 py-2 text-sm uppercase tracking-[0.3em] text-accent">Business Operations Platform</p>
-            <h1 className="text-4xl font-semibold tracking-tight text-ink sm:text-5xl">VitaranAI — Business Operations Platform</h1>
+            <p className="inline-flex rounded-full bg-surface-2 px-4 py-2 text-sm uppercase tracking-[0.3em] text-accent">Gas Agency Software</p>
+            <h1 className="text-4xl font-semibold tracking-tight text-ink sm:text-5xl">VitaranAI — Gas Agency Software for LPG Agencies &amp; Distributors</h1>
             <p className="max-w-3xl text-lg leading-8 text-ink-muted">
-              VitaranAI is Soxira&rsquo;s AI-powered business operations platform — helping distributors, manufacturers and growing businesses run procurement, inventory, sales and analytics from one system.
+              VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira AI Solutions in Hyderabad. It runs orders, delivery staff, full and empty cylinder stock, GST invoices and customer collections from one system on the web and Android.
             </p>
             <div className="relative mt-2 flex items-center justify-start">
               <span className="absolute -inset-1 animate-pulse rounded-xl bg-accent blur-sm" />
@@ -53,21 +53,21 @@ export default function DistributorPage() {
 
           <section className="grid gap-8 lg:grid-cols-2">
             <div className="rounded-[2rem] border border-line bg-surface p-8 shadow-2xl">
-              <h2 className="text-2xl font-semibold text-ink">Built for distribution networks</h2>
+              <h2 className="text-2xl font-semibold text-ink">Built for gas agencies</h2>
               <ul className="mt-6 space-y-4 text-ink-muted">
-                <li>AI-enabled order routing and allocation</li>
-                <li>Inventory monitoring and demand forecasting</li>
-                <li>Sales analytics for channel partners</li>
-                <li>Automated dealer engagement workflows</li>
+                <li>Domestic and commercial orders, plus online booking for customers</li>
+                <li>Full and empty cylinder stock per cylinder size</li>
+                <li>Delivery staff handover of cylinders and cash</li>
+                <li>GST invoices, credit limits and payment collections</li>
               </ul>
             </div>
             <div className="rounded-[2rem] border border-line bg-surface p-8 shadow-2xl">
               <h2 className="text-2xl font-semibold text-ink">Key benefits</h2>
               <ul className="mt-6 space-y-4 text-ink-muted">
-                <li>Reduce stockouts and improve fill rates</li>
-                <li>Optimize transportation and route efficiency</li>
-                <li>Deliver faster dealer service and support</li>
-                <li>Track distributor performance with analytics</li>
+                <li>A daily summary that matches the godown</li>
+                <li>Outstanding and overdue empties per customer</li>
+                <li>Fewer missed or duplicated bookings</li>
+                <li>Owner reports on the web and the Android app</li>
               </ul>
             </div>
           </section>
@@ -75,10 +75,10 @@ export default function DistributorPage() {
           <section className="space-y-6 rounded-[2rem] border border-line bg-surface-2 p-8 shadow-2xl">
             <h2 className="text-3xl font-semibold text-ink">What makes VitaranAI unique</h2>
             <div className="grid gap-4 sm:grid-cols-2">
-              {['AI Forecasting', 'Inventory Control', 'Route Planning', 'Dealer Insights'].map((capability) => (
+              {['Cylinder Stock', 'Orders & Delivery', 'GST Invoices', 'Collections'].map((capability) => (
                 <div key={capability} className="rounded-3xl bg-surface-2 p-6 text-ink ring-1 ring-line">
                   <h3 className="text-xl font-semibold text-ink">{capability}</h3>
-                  <p className="mt-3 text-ink-muted">Designed for high-growth Indian distribution models and tier-2 supply chains.</p>
+                  <p className="mt-3 text-ink-muted">Designed for how Indian LPG gas agencies work day to day.</p>
                 </div>
               ))}
             </div>
