@@ -28,7 +28,7 @@ const SOLUTIONS: SolutionCol[] = [
   {
     heading: 'Products',
     items: [
-      { label: 'VitaranAI (Our Business Operations Platform)', href: '/distributor-management-software' },
+      { label: 'VitaranAI (Gas Agency Software)', href: '/distributor-management-software' },
       { label: 'SAOP — AI Orchestration Platform (In Development)', href: '/saop-platform' },
       { label: 'Oracle ERP', href: '/oracle-erp' },
       { label: 'Oracle Fusion Cloud', href: '/oracle-fusion-cloud' },

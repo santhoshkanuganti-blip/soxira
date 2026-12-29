@@ -15,8 +15,8 @@ const SUGGESTED_PROMPTS = [
 
 const KB: { keywords: string[]; text: string }[] = [
   {
-    keywords: ['vitaranai', 'distributor', 'distribution', 'inventory', 'order', 'route', 'supply chain'],
-    text: 'VitaranAI is our flagship AI-powered operating system for small and medium businesses, distributors, and manufacturers. It automates procurement, inventory management, sales tracking, vendor management, route optimization, and analytics — reducing manual effort by up to 70%. Visit VitaranAI.in to explore.',
+    keywords: ['vitaranai', 'gas agency', 'lpg', 'cylinder', 'distributor', 'distribution'],
+    text: 'VitaranAI is gas agency software for LPG agencies and distributors in India, made by Soxira AI Solutions, Hyderabad. It runs orders, delivery staff, full and empty cylinder stock, GST invoices and customer collections on the web and Android. It does not do route optimisation or GPS tracking. Visit VitaranAI.in for pricing and a demo.',
   },
   {
     keywords: ['oracle', 'erp', 'fusion', 'scm', 'financials', 'hcm', 'oic', 'integration'],

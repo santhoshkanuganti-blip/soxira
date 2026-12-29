@@ -52,8 +52,8 @@ const COMPARISONS: Record<string, CompareData> = {
     criteria: [
       { name: 'Order processing', a: 'Automated order intake and processing, typically minutes from receipt to fulfillment.', b: 'Manual order entry across phone, WhatsApp and paper — commonly 3-4 hours per day of staff time.' },
       { name: 'Inventory visibility', a: 'Real-time stock visibility across all depots and dealer locations from one dashboard.', b: 'Visibility depends on manual stock counts and phone calls between locations; often stale by hours or days.' },
-      { name: 'Demand forecasting', a: 'AI-driven demand forecasting to prevent stockouts and overstocking.', b: 'Reordering based on experience and gut feel, with no systematic forecasting.' },
-      { name: 'Route planning', a: 'AI-optimized delivery routes with tracking and customer notifications.', b: 'Routes planned manually by drivers or dispatchers, with no systematic optimization.' },
+      { name: 'Cylinder stock', a: 'Full and empty cylinder stock per cylinder size, with a daily summary and a customer-wise cylinder ledger.', b: 'Paper registers of fulls and empties that rarely match the godown count.' },
+      { name: 'Delivery handover', a: 'Orders assigned to delivery staff, with a record of cylinders and cash each person took and returned.', b: 'Handover settled verbally at the end of the day, so shortages surface late.' },
       { name: 'Collections tracking', a: 'Automated payment reminders and outstanding-balance tracking.', b: 'Outstanding payments tracked in ledgers or spreadsheets, chased manually.' },
       { name: 'Setup effort', a: 'Structured onboarding with data migration support; live in weeks, not months.', b: 'No setup required, but every inefficiency listed above is already "live" and ongoing.' },
     ],
@@ -72,7 +72,7 @@ const COMPARISONS: Record<string, CompareData> = {
     faq: [
       { q: 'How long does it take to migrate from spreadsheets to VitaranAI?', a: 'Most distributors are live within a few weeks, including data migration and staff onboarding — timeline depends on the number of SKUs, locations and existing data quality.' },
       { q: 'Do our field sales and delivery teams need new hardware?', a: 'VitaranAI is mobile-ready and works on standard smartphones — no specialized hardware is required for field teams.' },
-      { q: 'What if we only want inventory tracking, not the full platform?', a: 'VitaranAI is modular — procurement, inventory, sales, vendor management and analytics can be adopted incrementally rather than all at once.' },
+      { q: 'What if we only want inventory tracking, not the full platform?', a: 'VitaranAI is built for LPG gas agencies and distributors. Most agencies start with orders, deliveries and cylinder stock, then add GST invoices and collections.' },
     ],
     ctaHref: '/distributor-management-software',
     ctaLabel: 'Explore VitaranAI',

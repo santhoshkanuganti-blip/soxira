@@ -42,7 +42,7 @@ export const siteConfig = {
     {
       title: 'Distributor Management Software',
       description:
-        'VitaranAI helps distributors automate inventory, sales, and distribution workflows.',
+        'VitaranAI is gas agency software for LPG agencies and distributors in India.',
       href: '/distributor-management-software',
     },
   ],

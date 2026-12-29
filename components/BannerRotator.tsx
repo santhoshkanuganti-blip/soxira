@@ -42,7 +42,7 @@ const banners = [
   },
   {
     title: 'VitaranAI Distribution',
-    description: 'AI-powered distributor management: inventory, orders, analytics. Trusted by India’s top networks.',
+    description: 'Gas agency software for LPG agencies and distributors: orders, deliveries, cylinder stock and collections.',
     cta: 'See VitaranAI',
     href: 'https://VitaranAI.in',
     bg: '',
