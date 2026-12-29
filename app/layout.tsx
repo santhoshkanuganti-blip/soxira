@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import ChatBot from '@/components/ChatBot';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
+import NewYearRibbon from '@/components/NewYearRibbon';
 import PromoBar from '@/components/PromoBar';
 import { db } from '@/lib/db';
 import './globals.css';
@@ -71,6 +72,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${headingFont.variable} ${orbitronFont.variable} ${bodyFont.variable} ${poppinsFont.variable} h-full antialiased`}>
       <body className="font-body min-h-screen bg-paper text-ink overflow-x-hidden">
+        <NewYearRibbon />
         <PromoBar promos={promos} />
         {children}
         <ChatBot />
